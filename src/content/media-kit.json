@@ -7,7 +7,6 @@
     "hero",
     "acquisition",
     "performances",
-    "portrait",
     "concept",
     "propos",
     "audience",
@@ -23,7 +22,7 @@
     "image": "/media/mih-hero-cover.png",
     "stats": [
       {
-        "value": "125K",
+        "value": "130K",
         "label": "abonnés"
       },
       {
@@ -35,7 +34,7 @@
         "label": "taux de rétention"
       },
       {
-        "value": "47",
+        "value": "50",
         "label": "épisodes"
       }
     ]
@@ -243,7 +242,7 @@
         "handle": "@monincroyablehistoire",
         "stats": [
           {
-            "value": "239K",
+            "value": "240K",
             "label": "Abonnés"
           },
           {
@@ -265,11 +264,11 @@
         "handle": "@monincroyablehistoire_mih",
         "stats": [
           {
-            "value": "22K",
+            "value": "24K",
             "label": "Abonnés"
           },
           {
-            "value": "3M",
+            "value": "5M",
             "label": "Vues sur les Reels"
           }
         ]
@@ -279,7 +278,7 @@
         "handle": "@monincroyablehistoiremedia",
         "stats": [
           {
-            "value": "95K",
+            "value": "97K",
             "label": "Abonnés"
           }
         ]
@@ -505,7 +504,7 @@
         },
         {
           "name": "Canada",
-          "value": 4.0
+          "value": 4
         },
         {
           "name": "Suisse",
